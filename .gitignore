@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Environment variables (NEVER commit this)
+backend/.env
+.env
+
+# Build output
+frontend/dist/
+frontend/build/
+
+# Temp/patch scripts (not needed in repo)
+backend/build_service.js
+backend/append_templates.js
+backend/append_rest.js
+backend/append_rest2.js
+backend/append_rest3.js
+backend/finish_templates.js
+backend/patch_date.js
+backend/patch_date2.js
+backend/patch_date_venue.js
+backend/patch_render_date.js
+backend/write_ai.js
+backend/write_banner.js
+backend/fix_fonts.js
+
+# Test files
+backend/test_encode.js
+backend/test_gifs.js
+backend/test.gif
+backend/diwali_test.gif
+backend/restaurant_test.gif
+backend/theatre_test.gif
+test.js
+test_banner.png
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
